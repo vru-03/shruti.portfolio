@@ -37,11 +37,20 @@ import {
 import { ContactTab } from './components/ContactTab';
 import { ResumeView } from './components/ResumeView';
 import {
+  FirstVisitStrip,
+  FloatingCornerBuddies,
+  FootstepDivider,
+  MilestoneGuide,
+  ParentKindWords,
+  ShareWhatsAppButton,
+} from './components/DelightSections';
+import {
   DOCTOR_CONTACT,
   Language,
   TabId,
   TRANSLATIONS,
 } from './data/translations';
+import { EXTRAS, getTimeOfDayKey } from './data/extras';
 
 const LANGUAGE_OPTIONS: { id: Language; label: string }[] = [
   { id: 'en', label: 'English' },
@@ -78,17 +87,23 @@ export default function App() {
       <Header activeTab={activeTab} content={t} onSelectTab={handleSelectTab} />
 
       <main className="mx-auto w-full max-w-[1100px] flex-1 px-5 sm:px-8 pt-6 pb-20">
-        {/* Top Trilingual Switcher Bar with Animated Spring Pill */}
+        {/* Top Time-of-Day Greeting + Compact Trilingual Switcher Bar */}
         {!showResume && (
-          <div className="flex flex-wrap items-center justify-between gap-3 pb-7">
-            <p className="text-xs sm:text-sm font-semibold text-[#52635F]">{t.doctorTitle}</p>
+          <div className="flex flex-wrap items-center justify-between gap-2.5 pb-6">
+            <p className="text-xs sm:text-sm font-semibold text-[#52635F] flex flex-wrap items-center gap-1.5">
+              <span className="text-[#E86F54] font-bold">
+                {EXTRAS[lang].greetings[getTimeOfDayKey()]}
+              </span>
+              <span aria-hidden="true" className="text-[#D4CCB9]">·</span>
+              <span>{t.doctorTitle}</span>
+            </p>
 
             <div
               role="group"
               aria-label={t.languageLabel}
-              className="inline-flex items-center gap-1 rounded-2xl bg-[#F4EFE4] p-1 border border-[#E7DEC9]"
+              className="inline-flex items-center gap-0.5 rounded-xl bg-[#F4EFE4] p-0.5 border border-[#E7DEC9]"
             >
-              <Globe className="h-3.5 w-3.5 text-[#52635F] ml-2 mr-1 hidden sm:block" />
+              <Globe className="h-3 w-3 text-[#52635F] ml-1.5 mr-0.5 hidden sm:block" />
               {LANGUAGE_OPTIONS.map((opt) => {
                 const active = lang === opt.id;
                 return (
@@ -96,7 +111,7 @@ export default function App() {
                     key={opt.id}
                     type="button"
                     onClick={() => setLang(opt.id)}
-                    className={`relative rounded-xl px-3.5 py-1.5 text-xs font-bold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                    className={`relative rounded-lg px-2.5 py-1 text-[11px] font-bold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                       active ? 'text-white' : 'text-[#52635F] hover:text-[#1D2D2A]'
                     }`}
                   >
@@ -104,7 +119,7 @@ export default function App() {
                       <motion.span
                         layoutId="activeLangPill"
                         transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                        className="absolute inset-0 rounded-xl bg-[#1D7A6E]"
+                        className="absolute inset-0 rounded-lg bg-[#1D7A6E]"
                       />
                     )}
                     <span className="relative z-10">{opt.label}</span>
@@ -355,6 +370,18 @@ export default function App() {
                     </motion.div>
                   </AnimatePresence>
                 </section>
+
+                <FootstepDivider />
+
+                {/* What Happens in the First Visit? 3-Step Visual Strip */}
+                <FirstVisitStrip lang={lang} />
+
+                <FootstepDivider />
+
+                {/* Calm Age-by-Age Milestone Guide (0–6m, 6–12m, 1–2y, 2+y) */}
+                <MilestoneGuide lang={lang} onAskStage={() => handleSelectTab('contact')} />
+
+                <FootstepDivider />
 
                 {/* Dedicated Resume PDF Spotlight Banner on Home Page */}
                 <section className="rounded-[28px] bg-gradient-to-r from-[#EAF3FC] via-[#F2F7FD] to-[#E5F4EF] border-2 border-[#CBE0F5] p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
@@ -698,6 +725,13 @@ export default function App() {
                   ))}
                 </section>
 
+                <FootstepDivider />
+
+                {/* Parent Kind Words / Feedback Strip */}
+                <ParentKindWords lang={lang} />
+
+                <FootstepDivider />
+
                 {/* Visual Education & Work Experience Timeline Cards */}
                 <section className="grid grid-cols-1 lg:grid-cols-12 gap-7">
                   {/* Education */}
@@ -788,11 +822,12 @@ export default function App() {
         )}
       </main>
 
-      {/* Warm Footer */}
+      {/* Warm Footer with 1-Tap WhatsApp Share Referral */}
       <footer className="no-print border-t border-[#EDE6D8] bg-[#FAF5EA]">
-        <div className="mx-auto max-w-[1100px] px-5 sm:px-8 py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#52635F]">
+        <div className="mx-auto max-w-[1100px] px-5 sm:px-8 pt-6 pb-20 sm:pb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-[#52635F]">
           <p className="font-semibold text-[#1D2D2A]">{t.footerNote}</p>
-          <div className="flex flex-wrap items-center gap-4">
+          <div className="flex flex-wrap items-center gap-3.5">
+            <ShareWhatsAppButton lang={lang} />
             <button
               type="button"
               onClick={handleOpenResume}
@@ -817,6 +852,9 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      {/* Floating Quick WhatsApp Button + Cute Cartoon Dr. Shruti Greeting Sticker */}
+      <FloatingCornerBuddies lang={lang} />
     </div>
   );
 }

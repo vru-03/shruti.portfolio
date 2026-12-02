@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Shruti's Portfolio",
+  "description": "Personal portfolio website for Dr. Shruti Prajapati, Pediatric Physiotherapist offering child-friendly clinic sessions and home visits in English, Gujarati, and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

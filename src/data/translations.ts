@@ -80,6 +80,10 @@ export interface TranslationContent {
   servicesPage: {
     kicker: string;
     heading: string;
+    headingLead: string;
+    headingSpot1: string;
+    headingJoin: string;
+    headingSpot2: string;
     sub: string;
     clinicCardTitle: string;
     clinicCardClinicName: string;
@@ -179,7 +183,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
   /* ===================== ENGLISH (Warm, Empowering, Joyful) ===================== */
   en: {
     brandName: 'Dr. Shruti Prajapati',
-    doctorTitle: 'Pediatric Physiotherapist · MPT, BPT',
+    doctorTitle: 'Welcome to my care space',
     nav: {
       home: 'Home',
       services: 'Services',
@@ -190,12 +194,12 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     languageLabel: 'Language',
     hero: {
       introHighlight: "I'm Dr. Shruti Prajapati",
-      kicker: 'Pediatric Physiotherapist · MPT (Pediatrics), BPT',
+      kicker: '',
       headingLine1: 'Every child has a',
       headingHighlight: 'special ability',
       headingLine2: 'waiting to shine.',
       subtitle:
-        'I work as a Pediatric Physiotherapist at Helping Hands Child Development & Education Center and also take personal home visits—turning movement therapy into laughter, play, and proud milestones.',
+        'I work full-time at Helping Hands Child Development & Education Center (Anand, Gujarat) and also take personal home visits—turning movement therapy into laughter, play, and proud milestones.',
       heartNote: 'Not disabled — differently abled, wonderfully unique, and full of possibilities.',
       primaryBtn: 'Contact Me',
       resumeBtn: 'Resume PDF',
@@ -211,11 +215,11 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     },
     highlights: {
       clinicTitle: 'Full-Time Pediatric PT',
-      clinicSub: 'Working at Helping Hands Child Development & Education Center',
+      clinicSub: 'Helping Hands Child Development & Education Center · Anand, Gujarat',
       homeTitle: 'Personal Home Visits',
-      homeSub: 'Charges depend honestly on the work your child needs',
-      ageTitle: 'Kids First · All Ages Welcome',
-      ageSub: 'Pediatric focus (0 – 14 yrs), plus physio & exercise plans for parents and any age',
+      homeSub: 'Charges depend honestly on the work needed',
+      ageTitle: 'Kids First · All Age Group Welcome',
+      ageSub: 'Specialized care for kids (0 – 14 yrs), plus physiotherapy, pain relief & recovery plans for all age groups',
     },
     quickHelp: {
       heading: 'How can I support your child today?',
@@ -267,20 +271,24 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     servicesPage: {
       kicker: 'Services & Care Options',
       heading: 'Joyful physiotherapy at the clinic or in your living room.',
+      headingLead: 'Joyful physiotherapy',
+      headingSpot1: 'at the clinic',
+      headingJoin: 'or',
+      headingSpot2: 'in your living room.',
       sub: 'Children blossom when they feel understood and safe. Choose the space where your child smiles most.',
       clinicCardTitle: 'Clinic Role',
-      clinicCardClinicName: 'Helping Hands Child Development & Education Center',
+      clinicCardClinicName: 'Helping Hands Child Development & Education Center · Anand, Gujarat',
       clinicCardDesc:
         'Full-time pediatric sessions in a bright, kid-friendly therapy environment built for balance, sensory play, and growth.',
       homeCardTitle: 'Personal Home Visits',
       homeCardDesc:
         'Unhurried, one-on-one therapy right at home—ideal for newborns, specially-abled children, post-cast care, or shy little ones.',
-      homeCardNote: 'Home visit charges depend on the exact clinical care & time your child needs.',
+      homeCardNote: 'Home visit charges depend on the exact clinical care & time needed.',
       listHeading: 'How I Help Children Grow',
       allAgesCard: {
         kicker: 'Beyond Pediatrics · BPT & MPT Physiotherapy',
-        title: 'Physiotherapy & Recovery Plans for Parents & All Ages',
-        desc: 'While pediatric physiotherapy is my specialization, my BPT & MPT foundation equips me to assess and help parents, adults, and seniors of any age—guiding you with personalized exercise plans and step-by-step recovery.',
+        title: 'Physiotherapy & Recovery Plans for All Age Groups',
+        desc: 'While pediatric physiotherapy is my specialization, my BPT & MPT foundation equips me to assess and help adults, seniors, and people of any age group—guiding you with personalized exercise plans and step-by-step recovery.',
         points: [
           'Back, neck, shoulder & knee pain relief',
           'Personalized home exercise & posture plans',
@@ -437,14 +445,14 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       ],
     },
     aboutPage: {
-      kicker: 'Get to Know Your Child’s Physiotherapist',
+      kicker: 'Get to Know Your Physiotherapist',
       heroName: "I'm Dr. Shruti Prajapati",
-      heroRole: 'Pediatric Physiotherapist · Helping Hands Child Development & Education Center',
+      heroRole: 'Pediatric Physiotherapist (MPT, BPT) · Helping Hands Clinic & Home Visits',
       heading: 'Where professional pediatric care meets a child’s playful world.',
       story1:
-        'I’m still a kid at heart—I love art, crafts, storybooks, and sitting right on the mat laughing with children. When therapy feels like friendship instead of a hospital routine, kids surprise everyone with how far they can go.',
+        'I’m still a kid at heart—I love art, crafts, reading, trekking, and sitting right on the mat laughing with children. When therapy feels like friendship instead of a hospital routine, kids surprise everyone with how far they can go.',
       story2:
-        'I hold a Master’s in Pediatric Physiotherapy (MPT) and a BPT from Charusat University. After working at Relife Developmental Center (RDCC), I now work full-time at Helping Hands Child Development & Education Center—and alongside my main focus on kids, I also help parents and adults of any age with physiotherapy assessments, exercise plans, and recovery.',
+        'I hold a Master’s in Pediatric Physiotherapy (MPT) and a BPT from Charusat University. After working at Relife Developmental Center (RDCC) in Vadodara, Gujarat, I now work full-time at Helping Hands Child Development & Education Center in Anand, Gujarat—and alongside my main focus on kids, I also help people of all age groups with physiotherapy assessments, exercise plans, and recovery.',
       heartPromise:
         'I never see a child through a label of “disability”—I see their special ability, their courage, and the love of the parents walking beside them.',
       hobbyLine: 'Art & Craft · Reading · Trekking',
@@ -485,12 +493,12 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       experience: [
         {
           role: 'Full-Time Job · Pediatric Physiotherapist',
-          place: 'Helping Hands Child Development & Education Center',
+          place: 'Helping Hands Child Development & Education Center · Anand, Gujarat',
           current: true,
         },
         {
           role: 'Personal Home Visits (Ongoing)',
-          place: 'One-on-one pediatric sessions at home (work-based charges)',
+          place: 'One-on-one physiotherapy sessions at home (work-based charges)',
           current: true,
         },
         {
@@ -500,7 +508,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
         },
         {
           role: 'Previous Job · Pediatric Clinical Therapist',
-          place: 'Relife Developmental Center for Children & Adults (RDCC)',
+          place: 'Relife Developmental Center for Children & Adults (RDCC) · Vadodara, Gujarat',
         },
       ],
       certHeading: 'Workshops & Conference Recognition',
@@ -516,7 +524,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       kicker: 'Direct WhatsApp & Contact',
       heading: 'Write your problem directly to me on WhatsApp.',
       sub: 'Fill in these quick details and tap send—your message opens straight inside my WhatsApp chat.',
-      formTitle: 'Send Your Child’s Details to Me',
+      formTitle: 'Send Your Details to Me',
       formSub: 'Share what’s going on and ask me about clinic slots or home visit charges.',
       nameLabel: 'Parent / Your Name',
       namePlaceholder: 'e.g. Priya Patel',
@@ -540,11 +548,11 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       emailTitle: 'Email Me',
       emailSub: 'Share medical reports or prescriptions with me',
       clinicBoxTitle: 'My Current Job (Clinic)',
-      clinicBoxName: 'Helping Hands Child Development & Education Center',
+      clinicBoxName: 'Helping Hands Child Development & Education Center · Anand, Gujarat',
       clinicBoxDesc: 'Full-time pediatric physiotherapy sessions by appointment.',
       homeBoxTitle: 'My Home Visits',
       homeBoxDesc:
-        'Individual home visits where charges depend transparently on the clinical care & work your child needs.',
+        'Individual home visits where charges depend transparently on the clinical care & work needed.',
       feeReminder:
         'Message or talk to me in English, ગુજરાતી, or हिन्दी — whatever feels closest to home.',
       copyText: 'Copy',
@@ -555,13 +563,13 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       printBtn: 'Print / Save PDF',
       noteBanner: 'My clinical resume — ready for PDF upload anytime.',
     },
-    footerNote: 'Dr. Shruti Prajapati · Pediatric Physiotherapist · Clinic & Home Visits',
+    footerNote: 'Dr. Shruti Prajapati · Clinic & Home Visits · Anand, Gujarat',
   },
 
   /* ===================== GUJARATI (Warm, Native, Heartfelt — Written Fresh for Gujarati Parents) ===================== */
   gu: {
     brandName: 'ડૉ. શ્રુતિ પ્રજાપતિ',
-    doctorTitle: 'બાળકોના ફિઝિયોથેરાપિસ્ટ · MPT, BPT',
+    doctorTitle: 'મારા કેર સ્પેસમાં આપનું સ્વાગત છે',
     nav: {
       home: 'હોમ',
       services: 'સેવાઓ',
@@ -572,18 +580,18 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     languageLabel: 'ભાષા',
     hero: {
       introHighlight: 'નમસ્તે, હું છું ડૉ. શ્રુતિ પ્રજાપતિ',
-      kicker: 'બાળકોના ફિઝિયોથેરાપિસ્ટ · MPT, BPT',
+      kicker: '',
       headingLine1: 'દરેક બાળકની પોતાની',
       headingHighlight: 'અનોખી દુનિયા',
       headingLine2: 'છે — ચાલો એને ખીલવીએ.',
       subtitle:
-        'તમારું બાળક બીજા જેવું બને એ જરૂરી નથી — એ પોતાની રીતે, હસતા-રમતા આગળ વધે એ જ સાચી જીત છે. હું હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ સેન્ટરમાં ફુલ-ટાઈમ કામ કરું છું અને ઘરે આવીને પણ પ્રેમથી થેરાપી આપું છું.',
+        'તમારું બાળક બીજા જેવું બને એ જરૂરી નથી — એ પોતાની રીતે, હસતા-રમતા આગળ વધે એ જ સાચી જીત છે. હું હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ સેન્ટર (આણંદ, ગુજરાત)માં ફુલ-ટાઈમ કામ કરું છું અને ઘરે આવીને પણ પ્રેમથી થેરાપી આપું છું.',
       heartNote: 'કોઈ બાળક પાછળ નથી — દરેકમાં આગળ વધવાની પોતાની અલગ જ આવડત હોય છે.',
       primaryBtn: 'સંપર્ક કરો',
       resumeBtn: 'રિઝ્યુમ PDF',
       secondaryBtn: 'સેવાઓ જુઓ',
       badgeDoctor: 'હું છું ડૉ. શ્રુતિ પ્રજાપતિ',
-      badgeSub: 'બાળકોની દોસ્ત · ફિઝિયોથેરાપિસ્ટ',
+      badgeSub: 'બાળકોના ફિઝિયોથેરાપિસ્ટ · MPT, BPT',
     },
     resumeStrip: {
       kicker: 'મારો અભ્યાસ અને અનુભવ',
@@ -593,11 +601,11 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     },
     highlights: {
       clinicTitle: 'ક્લિનિક પર સંભાળ',
-      clinicSub: 'હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ સેન્ટરમાં ફુલ-ટાઈમ નોકરી',
+      clinicSub: 'હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ સેન્ટર · આણંદ, ગુજરાત',
       homeTitle: 'ઘરે આવીને હોમ વિઝિટ',
-      homeSub: 'બાળકની જરૂરિયાત અને કામ મુજબ સાચો અને સ્પષ્ટ ચાર્જ',
+      homeSub: 'જરૂરિયાત અને કામ મુજબ સાચો અને સ્પષ્ટ ચાર્જ',
       ageTitle: 'બાળકો મુખ્ય · દરેક ઉંમર માટે',
-      ageSub: 'ખાસ બાળકો માટે (૦–૧૪ વર્ષ), સાથે જ મમ્મી-પપ્પા અને કોઈ પણ ઉંમર માટે ફિઝિયો અને કસરત પ્લાન',
+      ageSub: 'બાળકો (૦–૧૪ વર્ષ) માટે ખાસ કેર, સાથે જ દરેક ઉંમરના લોકો માટે ફિઝિયોથેરાપી અને કસરત પ્લાન',
     },
     quickHelp: {
       heading: 'તમારા મનમાં કઈ વાતની ચિંતા છે?',
@@ -648,21 +656,25 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     },
     servicesPage: {
       kicker: 'બાળકો માટે પ્રેમાળ થેરાપી',
-      heading: 'દવાખાનાનો ડર નહીં — રમત, હૂંફ અને ભરોસા સાથે ઉછેર.',
+      heading: 'દવાખાનાનો ડર નહીં — ક્લિનિક પર કે તમારા ઘરના આંગણામાં.',
+      headingLead: 'પ્રેમાળ ફિઝિયોથેરાપી',
+      headingSpot1: 'ક્લિનિક પર',
+      headingJoin: 'કે',
+      headingSpot2: 'તમારા ઘરના આંગણામાં.',
       sub: 'બાળક જ્યારે પોતાની જાતને સુરક્ષિત અને ખુશ અનુભવે, ત્યારે જ એ દિલથી નવું શીખે છે. તમને અનુકૂળ હોય તે વિકલ્પ પસંદ કરો.',
       clinicCardTitle: 'સેન્ટર પર થેરાપી',
-      clinicCardClinicName: 'હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ એન્ડ એજ્યુકેશન સેન્ટર',
+      clinicCardClinicName: 'હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ એન્ડ એજ્યુકેશન સેન્ટર · આણંદ, ગુજરાત',
       clinicCardDesc:
         'અહીં હું ફુલ-ટાઈમ પેડિયાટ્રિક ફિઝિયોથેરાપિસ્ટ તરીકે કામ કરું છું — જ્યાં બાળકો માટે રંગીન સાધનો, રમતો અને સુરક્ષિત વાતાવરણ છે.',
       homeCardTitle: 'તમારા ઘરે હોમ વિઝિટ',
       homeCardDesc:
         'ઘણાં બાળકો પોતાના ઘરના આંગણામાં અને પરિવાર વચ્ચે વધુ જલ્દી હળીમળી જાય છે. હું ઘરે આવીને શાંતિથી પૂરો સમય આપીને થેરાપી કરાવું છું.',
-      homeCardNote: 'હોમ વિઝિટનો ચાર્જ બાળકને જરૂરી કામ અને સમય મુજબ પહેલેથી સ્પષ્ટ જણાવાય છે.',
+      homeCardNote: 'હોમ વિઝિટનો ચાર્જ જરૂરી કામ અને સમય મુજબ પહેલેથી સ્પષ્ટ જણાવાય છે.',
       listHeading: 'હું બાળકોને આગળ વધવામાં કઈ રીતે મદદ કરું છું',
       allAgesCard: {
         kicker: 'બાળકો ઉપરાંત · દરેક ઉંમર માટે ફિઝિયોથેરાપી',
-        title: 'માતા-પિતા, વડીલો અને કોઈ પણ ઉંમર માટે સારવાર અને કસરત પ્લાન',
-        desc: 'બાળકોની ફિઝિયોથેરાપી મારી ખાસ નિપુણતા છે, અને મારા BPT તથા MPTના અભ્યાસ અને અનુભવ સાથે હું મમ્મી-પપ્પા, યુવાનો કે વડીલોની તકલીફો પણ તપાસીને યોગ્ય કસરતનો પ્લાન આપું છું અને જલ્દી સાજા થવામાં મદદ કરું છું.',
+        title: 'દરેક ઉંમરના લોકો માટે ફિઝિયોથેરાપી અને કસરત પ્લાન',
+        desc: 'બાળકોની ફિઝિયોથેરાપી મારી ખાસ નિપુણતા છે, અને મારા BPT તથા MPTના અભ્યાસ અને અનુભવ સાથે હું યુવાનો, વડીલો કે કોઈ પણ ઉંમરના વ્યક્તિની તકલીફ તપાસીને યોગ્ય કસરતનો પ્લાન આપું છું અને જલ્દી સાજા થવામાં મદદ કરું છું.',
         points: [
           'કમર, ગરદન, ખભા અને ઘૂંટણના દુખાવામાં રાહત',
           'તમારી જરૂરિયાત મુજબ ઘરે કરવાનો સરળ કસરત પ્લાન',
@@ -821,12 +833,12 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     aboutPage: {
       kicker: 'મારા વિશે થોડું જાણો',
       heroName: 'હું છું ડૉ. શ્રુતિ પ્રજાપતિ',
-      heroRole: 'બાળકોના ફિઝિયોથેરાપિસ્ટ · હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ સેન્ટર',
+      heroRole: 'બાળકોના ફિઝિયોથેરાપિસ્ટ (MPT, BPT) · હેલ્પિંગ હેન્ડ્સ ક્લિનિક અને હોમ વિઝિટ',
       heading: 'જ્યાં બાળકોની મસ્તી અને સાચી તબીબી સમજ એકસાથે મળે છે.',
       story1:
-        'જ્યારે આસપાસના લોકો બાળકની બીજા સાથે સરખામણી કરે, ત્યારે મમ્મી-પપ્પાના મન પર શું વીતે છે એ હું સારી રીતે સમજું છું. હું આજે પણ દિલથી બાળક જ છું — મને ચિત્રો દોરવા, વાર્તા વાંચવી અને જમીન પર બેસીને બાળકો સાથે હસતા-હસતા રમવું ખૂબ ગમે છે.',
+        'જ્યારે આસપાસના લોકો બાળકની બીજા સાથે સરખામણી કરે, ત્યારે મમ્મી-પપ્પાના મન પર શું વીતે છે એ હું સારી રીતે સમજું છું. હું આજે પણ દિલથી બાળક જ છું — મને ચિત્રો દોરવા, વાંચન, ટ્રેકિંગ અને જમીન પર બેસીને બાળકો સાથે હસતા-હસતા રમવું ખૂબ ગમે છે.',
       story2:
-        'ચારુસેટ યુનિવર્સિટીમાંથી BPT અને પેડિયાટ્રિક ફિઝિયોથેરાપી (MPT) પૂર્ણ કરી, અગાઉ રિલાઇફ ડેવલપમેન્ટલ સેન્ટર (RDCC)માં નોકરી કર્યા બાદ, અત્યારે હું હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ એન્ડ એજ્યુકેશન સેન્ટરમાં ફુલ-ટાઈમ નોકરી કરું છું. મારું મુખ્ય કામ બાળકો સાથે છે, સાથે જ હું માતા-પિતા અને કોઈ પણ ઉંમરના લોકોના દુખાવા કે રિકવરી માટે પણ કસરત પ્લાન અને માર્ગદર્શન આપું છું.',
+        'ચારુસેટ યુનિવર્સિટીમાંથી BPT અને પેડિયાટ્રિક ફિઝિયોથેરાપી (MPT) પૂર્ણ કરી, અગાઉ રિલાઇફ ડેવલપમેન્ટલ સેન્ટર (RDCC), વડોદરા, ગુજરાતમાં નોકરી કર્યા બાદ, અત્યારે હું હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ એન્ડ એજ્યુકેશન સેન્ટર, આણંદ, ગુજરાતમાં ફુલ-ટાઈમ નોકરી કરું છું. મારું મુખ્ય કામ બાળકો સાથે છે, સાથે જ હું દરેક ઉંમરના લોકોના દુખાવા કે રિકવરી માટે પણ કસરત પ્લાન અને માર્ગદર્શન આપું છું.',
       heartPromise:
         'મારી નજરે દરેક બાળકમાં કંઈક ખાસ હોય છે — આપણે એની ખામીઓ ગણવા નહીં, પણ એની ખૂબીઓને ઉજાગર કરવા સાથે મળીને મહેનત કરીએ છીએ.',
       hobbyLine: 'આર્ટ અને ક્રાફ્ટ · વાંચન · ટ્રેકિંગ',
@@ -867,12 +879,12 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       experience: [
         {
           role: 'ફુલ-ટાઈમ નોકરી · પેડિયાટ્રિક ફિઝિયોથેરાપિસ્ટ',
-          place: 'હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ એન્ડ એજ્યુકેશન સેન્ટર',
+          place: 'હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ એન્ડ એજ્યુકેશન સેન્ટર · આણંદ, ગુજરાત',
           current: true,
         },
         {
           role: 'વ્યક્તિગત હોમ વિઝિટ (હાલમાં ચાલુ)',
-          place: 'ઘરે આવીને બાળકની જરૂરિયાત મુજબ પ્રેમાળ થેરાપી',
+          place: 'ઘરે આવીને જરૂરિયાત મુજબ પ્રેમાળ થેરાપી',
           current: true,
         },
         {
@@ -882,7 +894,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
         },
         {
           role: 'અગાઉની નોકરી · પેડિયાટ્રિક ક્લિનિકલ થેરાપિસ્ટ',
-          place: 'રિલાઇફ ડેવલપમેન્ટલ સેન્ટર (RDCC)',
+          place: 'રિલાઇફ ડેવલપમેન્ટલ સેન્ટર (RDCC) · વડોદરા, ગુજરાત',
         },
       ],
       certHeading: 'તાલીમ અને સન્માન',
@@ -922,11 +934,11 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       emailTitle: 'ઈમેલ મોકલો',
       emailSub: 'રિપોર્ટ કે ડૉક્ટરની ચિઠ્ઠી માટે',
       clinicBoxTitle: 'મારી હાલની નોકરી (સેન્ટર)',
-      clinicBoxName: 'હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ એન્ડ એજ્યુકેશન સેન્ટર',
+      clinicBoxName: 'હેલ્પિંગ હેન્ડ્સ ચાઇલ્ડ ડેવલપમેન્ટ એન્ડ એજ્યુકેશન સેન્ટર · આણંદ, ગુજરાત',
       clinicBoxDesc: 'એપોઇન્ટમેન્ટ દ્વારા બાળકો માટે પ્રેમાળ ક્લિનિક થેરાપી.',
       homeBoxTitle: 'મારી હોમ વિઝિટ સેવા',
       homeBoxDesc:
-        'તમારા ઘરે આવીને વ્યક્તિગત થેરાપી — ચાર્જ બાળકને જરૂરી કામ મુજબ પહેલેથી સ્પષ્ટ જણાવાય છે.',
+        'તમારા ઘરે આવીને વ્યક્તિગત થેરાપી — ચાર્જ જરૂરી કામ મુજબ પહેલેથી સ્પષ્ટ જણાવાય છે.',
       feeReminder:
         'તમે ગુજરાતી, હિન્દી કે English — તમને જે ભાષા ફાવે એમાં મારી સાથે આરામથી વાત કરી શકો છો.',
       copyText: 'કોપી',
@@ -937,13 +949,13 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       printBtn: 'પ્રિન્ટ / PDF સેવ કરો',
       noteBanner: 'મારો રિઝ્યુમ — PDF ફાઇલ માટે તૈયાર.',
     },
-    footerNote: 'ડૉ. શ્રુતિ પ્રજાપતિ · બાળકોના ફિઝિયોથેરાપિસ્ટ · ક્લિનિક અને હોમ વિઝિટ',
+    footerNote: 'ડૉ. શ્રુતિ પ્રજાપતિ · ક્લિનિક અને હોમ વિઝિટ · આણંદ, ગુજરાત',
   },
 
   /* ===================== HINDI (Deeply Empathetic, Family-Like, Special-Ability Focused) ===================== */
   hi: {
     brandName: 'डॉ. श्रुति प्रजापति',
-    doctorTitle: 'बच्चों की फिजियोथेरेपिस्ट · MPT, BPT',
+    doctorTitle: 'मेरे केयर स्पेस में आपका स्वागत है',
     nav: {
       home: 'होम',
       services: 'सेवाएं',
@@ -954,18 +966,18 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     languageLabel: 'भाषा',
     hero: {
       introHighlight: 'मैं हूँ डॉ. श्रुति प्रजापति',
-      kicker: 'बच्चों की फिजियोथेरेपिस्ट · MPT (पीडियाट्रिक्स), BPT',
+      kicker: '',
       headingLine1: 'हर बच्चा अनोखा है — उसकी अपनी',
       headingHighlight: 'खास ताक़त',
       headingLine2: 'को पंख दें।',
       subtitle:
-        'माता-पिता के मन की हर चिंता को मैं महसूस करती हूँ। मैं हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर में फुल-टाइम काम करती हूँ और होम विज़िट भी करती हूँ — जहाँ इलाज नहीं, प्यार और खेल होता है।',
+        'माता-पिता के मन की हर चिंता को मैं महसूस करती हूँ। मैं हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर (आनंद, गुजरात) में फुल-टाइम काम करती हूँ और होम विज़िट भी करती हूँ — जहाँ इलाज नहीं, प्यार और खेल होता है।',
       heartNote: 'कोई बच्चा कमज़ोर या अक्षम नहीं होता — बस उसका सीखने का तरीका थोड़ा खास होता है।',
       primaryBtn: 'संपर्क करें',
       resumeBtn: 'रिज़्यूमे PDF',
       secondaryBtn: 'सेवाएं देखें',
       badgeDoctor: 'मैं हूँ डॉ. श्रुति प्रजापति',
-      badgeSub: 'बच्चों की दोस्त और फिजियोथेरेपिस्ट',
+      badgeSub: 'बच्चों की फिजियोथेरेपिस्ट · MPT, BPT',
     },
     resumeStrip: {
       kicker: 'ऑफिशियल रिज़्यूमे PDF',
@@ -975,11 +987,11 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     },
     highlights: {
       clinicTitle: 'फुल-टाइम बाल फिजियो',
-      clinicSub: 'हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट सेंटर में कार्यरत',
+      clinicSub: 'हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट सेंटर · आनंद, गुजरात',
       homeTitle: 'घर पर होम विज़िट',
-      homeSub: 'चार्ज बच्चे के ज़रूरी काम और समय के अनुसार',
-      ageTitle: 'बच्चे मुख्य · हर उम्र के लिए देखभाल',
-      ageSub: 'मुख्य रूप से बच्चों (0–14 वर्ष) के लिए, साथ ही माता-पिता व किसी भी उम्र के लिए फिजियो व एक्सरसाइज़ प्लान',
+      homeSub: 'चार्ज ज़रूरी काम और समय के अनुसार',
+      ageTitle: 'बच्चे मुख्य · हर उम्र के लिए',
+      ageSub: 'बच्चों (0–14 वर्ष) की विशेष देखभाल के साथ हर उम्र के लोगों के लिए फिजियोथेरेपी और रिकवरी प्लान',
     },
     quickHelp: {
       heading: 'मन में कोई सवाल है? मैं सरल भाषा में समझाती हूँ',
@@ -1030,21 +1042,25 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     },
     servicesPage: {
       kicker: 'अपनापन और देखभाल',
-      heading: 'हर बच्चे की रफ़्तार अलग है — और हर छोटा कदम जश्न के लायक है।',
+      heading: 'खुशनुमा फिजियोथेरेपी क्लिनिक में या आपके घर पर।',
+      headingLead: 'खुशनुमा फिजियोथेरेपी',
+      headingSpot1: 'क्लिनिक में',
+      headingJoin: 'या',
+      headingSpot2: 'आपके घर पर।',
       sub: 'डरावने अस्पताल जैसा माहौल नहीं, बल्कि ऐसी जगह जहाँ बच्चा हँसते हुए अपने मन से खेले।',
       clinicCardTitle: 'क्लिनिक सेवा',
-      clinicCardClinicName: 'हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर',
+      clinicCardClinicName: 'हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर · आनंद, गुजरात',
       clinicCardDesc:
         'जहाँ मैं फुल-टाइम पीडियाट्रिक फिजियोथेरेपिस्ट हूँ — बच्चों के लिए सुरक्षित, रंगीन और आनंदमय माहौल में थेरेपी।',
       homeCardTitle: 'घर पर होम विज़िट',
       homeCardDesc:
         'कई बच्चे अपने घर और अपनों के बीच सबसे खुलकर आगे बढ़ते हैं। मैं आपके घर आकर धैर्य और प्यार से सेशन देती हूँ।',
-      homeCardNote: 'होम विज़िट का शुल्क हर बच्चे के ज़रूरी काम और समय के अनुसार साफ-सुथरे ढंग से तय होता है।',
+      homeCardNote: 'होम विज़िट का शुल्क ज़रूरी काम और समय के अनुसार साफ-सुथरे ढंग से तय होता है।',
       listHeading: 'मैं बच्चों के विकास में कैसे मदद करती हूँ',
       allAgesCard: {
         kicker: 'बच्चों के साथ-साथ · हर उम्र के लिए फिजियोथेरेपी',
-        title: 'माता-पिता, बड़ों और बुजुर्गों के लिए भी फिजियोथेरेपी व एक्सरसाइज़ प्लान',
-        desc: 'बच्चों की फिजियोथेरेपी मेरी खास विशेषज्ञता है, और मेरे BPT व MPT के ज्ञान और अनुभव के साथ मैं माता-पिता या किसी भी उम्र के व्यक्ति की समस्या देखकर सही एक्सरसाइज़ प्लान और रिकवरी में मदद करती हूँ।',
+        title: 'हर उम्र के लोगों के लिए फिजियोथेरेपी व एक्सरसाइज़ प्लान',
+        desc: 'बच्चों की फिजियोथेरेपी मेरी खास विशेषज्ञता है, और मेरे BPT व MPT के ज्ञान और अनुभव के साथ मैं बड़ों, बुजुर्गों या किसी भी उम्र के व्यक्ति की समस्या देखकर सही एक्सरसाइज़ प्लान और रिकवरी में मदद करती हूँ।',
         points: [
           'कमर, गर्दन, कंधे और घुटनों के दर्द में राहत',
           'आपकी ज़रूरत के अनुसार आसान होम एक्सरसाइज़ प्लान',
@@ -1203,12 +1219,12 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
     aboutPage: {
       kicker: 'अपनेपन और विश्वास की कहानी',
       heroName: 'मैं हूँ डॉ. श्रुति प्रजापति',
-      heroRole: 'पीडियाट्रिक फिजियोथेरेपिस्ट · हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट सेंटर',
+      heroRole: 'पीडियाट्रिक फिजियोथेरेपिस्ट (MPT, BPT) · हेल्पिंग हैंड्स क्लिनिक और होम विज़िट',
       heading: 'जो बच्चों के साथ बच्चा बनकर उनकी दुनिया को खूबसूरत बनाती है।',
       story1:
         'मैं जानती हूँ कि माता-पिता के लिए अपने बच्चे की छोटी-सी परेशानी भी कितना बड़ा बोझ लगती है। इसलिए मैं बच्चों को “मरीज़” नहीं, अपना छोटा दोस्त मानती हूँ — हम साथ में रंग भरते हैं, खेलते हैं और हँसते-हँसते नए मुकाम हासिल करते हैं।',
       story2:
-        'चारुसट यूनिवर्सिटी से BPT और MPT (पीडियाट्रिक्स) के बाद, पहले रिलाइफ डेवलपमेंटल सेंटर (RDCC) में जॉब करने के पश्चात, अब मैं हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर में फुल-टाइम कार्यरत हूँ। मेरा मुख्य फोकस बच्चों पर है, साथ ही मैं माता-पिता व किसी भी उम्र के लोगों के दर्द और रिकवरी के लिए भी जाँच कर सही एक्सरसाइज़ प्लान देती हूँ।',
+        'चारुसट यूनिवर्सिटी से BPT और MPT (पीडियाट्रिक्स) के बाद, पहले रिलाइफ डेवलपमेंटल सेंटर (RDCC), वडोदरा, गुजरात में जॉब करने के पश्चात, अब मैं हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर, आनंद, गुजरात में फुल-टाइम कार्यरत हूँ। मेरा मुख्य फोकस बच्चों पर है, साथ ही मैं हर उम्र के लोगों के दर्द और रिकवरी के लिए भी जाँच कर सही एक्सरसाइज़ प्लान देती हूँ।',
       heartPromise:
         'मेरा विश्वास साफ है: हर बच्चे के भीतर अपनी एक खास रोशनी होती है — उसे बस तुलना नहीं, प्यार और सही साथ चाहिए।',
       hobbyLine: 'आर्ट और क्राफ्ट · रीडिंग · ट्रेकिंग',
@@ -1249,12 +1265,12 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       experience: [
         {
           role: 'फुल-टाइम जॉब · पीडियाट्रिक फिजियोथेरेपिस्ट',
-          place: 'हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर',
+          place: 'हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर · आनंद, गुजरात',
           current: true,
         },
         {
           role: 'पर्सनल होम विज़िट (वर्तमान में जारी)',
-          place: 'घर आकर बच्चे के काम और ज़रूरत के अनुसार विशेष सेशन',
+          place: 'घर आकर काम और ज़रूरत के अनुसार विशेष सेशन',
           current: true,
         },
         {
@@ -1264,7 +1280,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
         },
         {
           role: 'पूर्व जॉब · पीडियाट्रिक क्लिनिकल थेरेपिस्ट',
-          place: 'रिलाइफ डेवलपमेंटल सेंटर (RDCC)',
+          place: 'रिलाइफ डेवलपमेंटल सेंटर (RDCC) · वडोदरा, गुजरात',
         },
       ],
       certHeading: 'वर्कशॉप और सम्मान',
@@ -1280,7 +1296,7 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       kicker: 'सीधा व्हाट्सएप और संपर्क',
       heading: 'अपनी समस्या सीधे मुझे व्हाट्सएप पर लिखें।',
       sub: 'नीचे 4 आसान जानकारी भरें और सेंड दबाएं — आपका संदेश सीधे मेरे व्हाट्सएप चैट में खुल जाएगा।',
-      formTitle: 'मुझे व्हाट्सएप पर बच्चे की जानकारी भेजें',
+      formTitle: 'मुझे व्हाट्सएप पर जानकारी भेजें',
       formSub: 'समय या होम विज़िट चार्ज पूछने के लिए बेझिझक मुझे लिखें।',
       nameLabel: 'माता-पिता / आपका नाम',
       namePlaceholder: 'जैसे: प्रिया पटेल',
@@ -1304,11 +1320,11 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       emailTitle: 'ईमेल भेजें',
       emailSub: 'रिपोर्ट या डॉक्टर की पर्ची के लिए',
       clinicBoxTitle: 'मेरी वर्तमान जॉब (क्लिनिक)',
-      clinicBoxName: 'हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर',
+      clinicBoxName: 'हेल्पिंग हैंड्स चाइल्ड डेवलपमेंट एंड एजुकेशन सेंटर · आनंद, गुजरात',
       clinicBoxDesc: 'अपॉइंटमेंट द्वारा बच्चों के लिए दोस्ताना क्लिनिक सेशन।',
       homeBoxTitle: 'मेरी होम विज़िट सेवा',
       homeBoxDesc:
-        'आपके घर पर व्यक्तिगत फिजियोथेरेपी — चार्ज बच्चे की ज़रूरत और काम के अनुसार पहले ही बता दिए जाते हैं।',
+        'आपके घर पर व्यक्तिगत फिजियोथेरेपी — चार्ज ज़रूरत और काम के अनुसार पहले ही बता दिए जाते हैं।',
       feeReminder:
         'आप हिन्दी, गुजराती या English — जिस भाषा में मन चाहे, मुझसे खुलकर बात कर सकते हैं।',
       copyText: 'कॉपी',
@@ -1319,6 +1335,6 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       printBtn: 'प्रिंट / PDF सेव करें',
       noteBanner: 'मेरा ऑफिशियल रिज़्यूमे — आपकी PDF फाइल के लिए तैयार।',
     },
-    footerNote: 'डॉ. श्रुति प्रजापति · बच्चों की फिजियोथेरेपिस्ट · क्लिनिक और होम विज़िट',
+    footerNote: 'डॉ. श्रुति प्रजापति · क्लिनिक और होम विज़िट · आनंद, गुजरात',
   },
 };

@@ -163,12 +163,9 @@ export default function App() {
                   {/* Hero Copy & Tactile Buttons (Appears SECOND on mobile, LEFT on desktop) */}
                   <div className="order-2 lg:order-1 lg:col-span-7 space-y-5">
                     {/* Highlighted "I'm Dr. Shruti Prajapati" Callout */}
-                    <div className="space-y-1.5">
+                    <div>
                       <p className="inline-block font-display text-lg sm:text-xl font-bold text-[#1D7A6E] bg-[#E3F5EE] px-4 py-1.5 rounded-2xl border border-[#BDE4D6]">
                         {t.hero.introHighlight}
-                      </p>
-                      <p className="text-xs sm:text-sm font-medium text-[#52635F] pt-1">
-                        {t.hero.kicker}
                       </p>
                     </div>
 
@@ -423,14 +420,39 @@ export default function App() {
                 transition={{ duration: 0.24, ease: [0.16, 1, 0.3, 1] }}
                 className="space-y-12"
               >
-                <section className="max-w-2xl space-y-2.5">
+                <section className="max-w-4xl space-y-3">
                   <p className="text-xs sm:text-sm font-bold text-[#1D7A6E]">
                     {t.servicesPage.kicker}
                   </p>
-                  <h1 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#1D2D2A]">
-                    {t.servicesPage.heading}
+                  <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.6rem] font-bold leading-[1.2] tracking-tight text-[#1D2D2A]">
+                    <span>{t.servicesPage.headingLead} </span>
+                    <span className="inline sm:block lg:inline mt-0 sm:mt-1 lg:mt-0">
+                      <span className="inline-block rounded-xl bg-[#E3F5EE] px-2.5 py-0.5 text-[#1D7A6E] sm:whitespace-nowrap">
+                        {t.servicesPage.headingSpot1}
+                      </span>{' '}
+                      <span className="font-medium text-[#52635F]">{t.servicesPage.headingJoin}</span>{' '}
+                      <span className="relative inline-block text-[#E86F54] sm:whitespace-nowrap">
+                        {t.servicesPage.headingSpot2}
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 220 12"
+                          fill="none"
+                          className="absolute -bottom-1 left-0 w-full h-2.5"
+                          preserveAspectRatio="none"
+                        >
+                          <path
+                            d="M3 9C62 2.5 156 2.5 217 8.5"
+                            stroke="#F4B942"
+                            strokeWidth="4"
+                            strokeLinecap="round"
+                          />
+                        </svg>
+                      </span>
+                    </span>
                   </h1>
-                  <p className="text-base text-[#52635F] leading-relaxed">{t.servicesPage.sub}</p>
+                  <p className="text-base text-[#52635F] leading-relaxed max-w-2xl">
+                    {t.servicesPage.sub}
+                  </p>
                 </section>
 
                 {/* Illustrated Clinic Role vs Home Visits Spread */}

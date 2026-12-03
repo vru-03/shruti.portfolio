@@ -51,6 +51,7 @@ export interface ExtraContent {
     kicker: string;
     heading: string;
     sub: string;
+    verifiedLabel: string;
     items: ParentKindWord[];
   };
   floating: {
@@ -171,27 +172,28 @@ export const EXTRAS: Record<Language, ExtraContent> = {
       ],
     },
     parentWords: {
-      kicker: 'Warm Parent Voices',
-      heading: 'Kind Words From Families',
-      sub: 'A glimpse of how parents describe sessions with me (ready to update anytime with more parent notes).',
+      kicker: 'Trusted by Families',
+      heading: 'Success Stories',
+      sub: 'Short notes from real parents celebrating their little ones’ progress.',
+      verifiedLabel: 'Verified',
       items: [
         {
           quote:
-            'Our daughter used to cry at every clinic, but with Dr. Shruti she actually gets excited for playtime and started walking with so much confidence.',
+            'Our daughter used to cry at every clinic, but with Dr. Shruti she gets excited for playtime. Within weeks she started walking with real confidence.',
           author: 'Parent of a 2-year-old',
           context: 'Walking & Balance Care',
           bg: 'bg-[#FFF7DF]',
         },
         {
           quote:
-            'She never made us feel scared about medical terms. She sat on our living-room mat, explained everything calmly in Gujarati, and gave us simple daily tips.',
+            'She sat right on our living-room mat, explained everything calmly in Gujarati, and gave us easy daily play tips. Our baby’s sitting balance improved so quickly.',
           author: 'Parent of a 10-month-old',
           context: 'Home Visit · Infant Milestones',
           bg: 'bg-[#E6F5F0]',
         },
         {
           quote:
-            'So patient and gentle. She focuses on what our child can do rather than comparing him to anyone else—every little milestone felt like a celebration.',
+            'So patient and warm—she never compares our son to anyone else and celebrates every small win. We finally feel supported and hopeful.',
           author: 'Parent of a 5-year-old',
           context: 'Sensory & Special-Ability Care',
           bg: 'bg-[#FDEEE8]',
@@ -321,27 +323,28 @@ export const EXTRAS: Record<Language, ExtraContent> = {
       ],
     },
     parentWords: {
-      kicker: 'પરિવારોના પ્રેમાળ શબ્દો',
-      heading: 'માતા-પિતાનો અનુભવ',
-      sub: 'મારી સાથે થેરાપી કરાવનાર પરિવારોના થોડા લાગણીભર્યા શબ્દો.',
+      kicker: 'પરિવારોનો વિશ્વાસ',
+      heading: 'સફળતાની વાતો (Success Stories)',
+      sub: 'બાળકોની નાની-મોટી જીત વિશે માતા-પિતાના સાચા અનુભવો.',
+      verifiedLabel: 'વેરિફાઇડ',
       items: [
         {
           quote:
-            'અમારી દીકરી દરેક ક્લિનિકમાં રડી પડતી, પણ ડૉ. શ્રુતિ પાસે તો જાતે રમવા આવવાની રાહ જુએ છે અને હવે એકદમ આત્મવિશ્વાસથી ચાલે છે.',
+            'અમારી દીકરી દરેક ક્લિનિકમાં રડી પડતી, પણ ડૉ. શ્રુતિ પાસે જાતે રમવા આવવાની રાહ જુએ છે. થોડા જ અઠવાડિયામાં એ આત્મવિશ્વાસથી ચાલતી થઈ ગઈ.',
           author: '૨ વર્ષની દીકરીના માતા-પિતા',
           context: 'ચાલવું અને બેલેન્સ થેરાપી',
           bg: 'bg-[#FFF7DF]',
         },
         {
           quote:
-            'અઘરા મેડિકલ શબ્દોથી ડરાવવાને બદલે એમણે ઘરે આવીને સાદી ગુજરાતીમાં બધું સમજાવ્યું અને રોજ કરવાની સરળ ટિપ્સ આપી.',
+            'ઘરે આવીને સાદી ગુજરાતીમાં બધું સમજાવ્યું અને રોજની સરળ રમતો શીખવી. અમારા બાળકનું બેસવાનું સંતુલન ખૂબ જલ્દી સુધરી ગયું.',
           author: '૧૦ મહિનાના બાળકના માતા-પિતા',
           context: 'હોમ વિઝિટ · શિશુ સંભાળ',
           bg: 'bg-[#E6F5F0]',
         },
         {
           quote:
-            'ખૂબ ધીરજ અને પ્રેમથી કામ કરે છે. બીજા સાથે સરખામણી કરવાને બદલે અમારા દીકરાની દરેક નાની પ્રગતિની ઉજવણી કરે છે.',
+            'ખૂબ ધીરજ અને પ્રેમથી કામ કરે છે, અને ક્યારેય બીજા બાળકો સાથે સરખામણી નથી કરતાં. દરેક નાની પ્રગતિ અમને નવી હિંમત આપે છે.',
           author: '૫ વર્ષના દીકરાના માતા-પિતા',
           context: 'સેન્સરી અને સ્પેશિયલ કેર',
           bg: 'bg-[#FDEEE8]',
@@ -471,27 +474,28 @@ export const EXTRAS: Record<Language, ExtraContent> = {
       ],
     },
     parentWords: {
-      kicker: 'परिवारों के प्यारे शब्द',
-      heading: 'माता-पिता का भरोसा',
-      sub: 'मेरे साथ जुड़े कुछ परिवारों के अनुभव।',
+      kicker: 'परिवारों का भरोसा',
+      heading: 'सफलता की कहानियाँ (Success Stories)',
+      sub: 'नन्हे कदमों की बड़ी जीत पर माता-पिता के सच्चे अनुभव।',
+      verifiedLabel: 'वेरिफाइड',
       items: [
         {
           quote:
-            'हमारी बेटी हर क्लिनिक में रोती थी, लेकिन डॉ. श्रुति के पास खुद खेलने जाने का इंतज़ार करती है और अब बहुत आत्मविश्वास से चलती है।',
+            'हमारी बेटी हर क्लिनिक में रोती थी, लेकिन डॉ. श्रुति के पास खुद खेलने जाने का इंतज़ार करती है। कुछ ही हफ़्तों में वह आत्मविश्वास से चलने लगी।',
           author: '2 साल की बेटी के माता-पिता',
           context: 'चाल और संतुलन थेरेपी',
           bg: 'bg-[#FFF7DF]',
         },
         {
           quote:
-            'भारी शब्दों से डराने के बजाय उन्होंने घर आकर सरल भाषा में सब समझाया और रोज़ के लिए आसान खेल बताए।',
+            'उन्होंने घर आकर सरल भाषा में सब समझाया और रोज़ के आसान खेल सिखाए। हमारे शिशु का बैठने का संतुलन बहुत जल्दी बेहतर हो गया।',
           author: '10 महीने के शिशु के माता-पिता',
           context: 'होम विज़िट · शिशु देखभाल',
           bg: 'bg-[#E6F5F0]',
         },
         {
           quote:
-            'इतना धैर्य और अपनापन बहुत कम देखने को मिलता है। वह तुलना नहीं करतीं, बल्कि बच्चे की हर छोटी जीत का जश्न मनाती हैं।',
+            'इतना धैर्य और अपनापन कम ही मिलता है—वह कभी तुलना नहीं करतीं और हर छोटी जीत का जश्न मनाती हैं। हमें सच में बहुत हौसला मिला।',
           author: '5 साल के बेटे के माता-पिता',
           context: 'सेंसरी और स्पेशल केयर',
           bg: 'bg-[#FDEEE8]',

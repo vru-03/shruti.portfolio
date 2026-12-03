@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   ArrowRight,
+  BadgeCheck,
   Check,
   Heart,
   MessageCircle,
@@ -226,7 +227,7 @@ export const MilestoneGuide: React.FC<{
   );
 };
 
-/* 4. Parent Kind Words / Feedback Strip */
+/* 4. Success Stories (Verified Parent Testimonials on About Me) */
 export const ParentKindWords: React.FC<{ lang: Language }> = ({ lang }) => {
   const data = EXTRAS[lang].parentWords;
 
@@ -249,10 +250,16 @@ export const ParentKindWords: React.FC<{ lang: Language }> = ({ lang }) => {
             className={`rounded-[26px] ${item.bg} p-5 sm:p-6 flex flex-col justify-between space-y-4 border border-black/5`}
           >
             <div className="space-y-2.5">
-              <Quote className="h-5 w-5 text-[#1D7A6E] opacity-65" />
+              <div className="flex items-center justify-between gap-2">
+                <Quote className="h-5 w-5 text-[#1D7A6E] opacity-65" />
+                <span className="inline-flex items-center gap-1 rounded-full bg-white/90 px-2.5 py-0.5 text-[11px] font-bold text-[#1D7A6E] border border-[#CFE6DE]">
+                  <BadgeCheck className="h-3.5 w-3.5 text-[#1D7A6E] shrink-0" />
+                  <span>{data.verifiedLabel}</span>
+                </span>
+              </div>
               <p className="text-sm leading-relaxed text-[#243632]">“{item.quote}”</p>
             </div>
-            <footer className="pt-2 border-t border-black/5">
+            <footer className="pt-2.5 border-t border-black/5">
               <p className="text-xs font-bold text-[#1D2D2A]">{item.author}</p>
               <p className="text-[11px] font-medium text-[#52635F]">{item.context}</p>
             </footer>

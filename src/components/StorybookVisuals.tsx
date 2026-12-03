@@ -354,158 +354,257 @@ export const ColorfulServiceIcon: React.FC<{
   }
 };
 
-/* 7. Minimalist Continuous Line-Art + Pastel Fill: Doctor High-Fiving a Seated Child */
+/* 7. Minimalist Storybook Cartoon SVG: Doctor High-Fiving a Happy Child (Simple Words Guide) */
 export const LineArtHighFiveGraphic: React.FC<{ className?: string }> = ({
-  className = 'w-40 sm:w-44 h-auto shrink-0',
+  className = 'w-40 sm:w-48 h-auto shrink-0',
 }) => (
   <svg
-    viewBox="0 0 220 135"
+    viewBox="0 0 210 142"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    aria-label="Minimalist line drawing of a friendly pediatric doctor high-fiving a little child"
+    aria-label="Friendly cartoon doctor giving a cheerful high-five to a smiling child"
     className={className}
   >
-    {/* Soft pastel fills behind crisp continuous ink strokes */}
-    <path
-      d="M22 118C28 84 44 58 66 56C78 55 88 64 95 79L80 118H22Z"
-      fill="#EAF5F1"
-    />
-    <circle cx="72" cy="40" r="16" fill="#F3C39D" />
-    <path d="M55 34C50 22 62 14 75 18C85 21 89 31 85 40C77 32 65 30 55 34Z" fill="#7D5E55" />
-    <path d="M44 26C38 22 39 14 48 16C55 18 57 25 54 31C50 29 47 28 44 26Z" fill="#7D5E55" />
-    {/* Warm pastel high-five hands */}
-    <circle cx="107" cy="64" r="9" fill="#F3C39D" />
-    {/* Seated toddler pastel fills */}
-    <circle cx="152" cy="59" r="14" fill="#F5C9A5" />
-    <path d="M139 54C141 42 156 39 165 48C168 52 168 59 166 64C158 55 148 52 139 54Z" fill="#8B6A5E" />
-    <path d="M137 74C142 71 158 71 163 76L166 101H138L137 74Z" fill="#F6B0A4" />
-    <path d="M138 100L110 112L116 122L146 111L130 126L140 130L166 112L164 100H138Z" fill="#9ED3C5" />
-    <ellipse cx="107" cy="116" rx="7" ry="4" transform="rotate(-24 107 116)" fill="#B5A4D6" />
-    <ellipse cx="131" cy="127" rx="7" ry="4" transform="rotate(14 131 127)" fill="#B5A4D6" />
+    {/* Soft pastel background blobs */}
+    <ellipse cx="106" cy="126" rx="84" ry="10" fill="#F2E8D5" />
+    <circle cx="62" cy="70" r="42" fill="#E6F5F0" />
+    <circle cx="148" cy="78" r="34" fill="#FFF3CF" />
 
-    {/* Crisp minimalist single-line ink strokes */}
+    {/* Joyful high-five sparkles */}
+    <path d="M105 26v-9M95 30l-6-6M115 30l6-6" stroke="#E86F54" strokeWidth="2.4" strokeLinecap="round" />
+    <circle cx="105" cy="40" r="3.5" fill="#F4B942" />
+
+    {/* Cartoon Doctor (left, kneeling warmly) */}
+    {/* Hair bun & head */}
+    <circle cx="48" cy="36" r="8" fill="#2A3B38" />
+    <circle cx="61" cy="46" r="15" fill="#FCE0CA" stroke="#1D2D2A" strokeWidth="2.2" />
     <path
-      d="M6 119H24C29 85 44 59 64 56C78 54 88 66 95 79L105 64C108 60 113 61 113 65L103 86C99 95 88 99 82 92C76 85 78 72 86 68"
-      stroke="#23322E"
-      strokeWidth="1.9"
-      strokeLinecap="round"
+      d="M47 44c2-10 10-15 19-13 6 1 10 5 10 11-5-4-11-5-17-3-4 1-8 3-12 5z"
+      fill="#2A3B38"
+    />
+    {/* Doctor face */}
+    <circle cx="57" cy="46" r="1.6" fill="#1D2D2A" />
+    <circle cx="66" cy="46" r="1.6" fill="#1D2D2A" />
+    <path d="M58 52c2.2 2.4 5.8 2.4 8 0" stroke="#1D2D2A" strokeWidth="1.9" strokeLinecap="round" />
+    <circle cx="53.5" cy="50" r="2.2" fill="#F5A695" opacity="0.7" />
+    <circle cx="69" cy="50" r="2.2" fill="#F5A695" opacity="0.7" />
+
+    {/* Doctor white coat & teal scrubs */}
+    <path
+      d="M44 66c0-5 5-8 17-8s17 3 17 8l4 42H40l4-42z"
+      fill="#FFFFFF"
+      stroke="#1D2D2A"
+      strokeWidth="2.2"
       strokeLinejoin="round"
     />
+    <path d="M55 59l6 15 6-15" fill="#DFF5EE" stroke="#1D7A6E" strokeWidth="2" strokeLinejoin="round" />
+    {/* Stethoscope curve */}
     <path
-      d="M56 35C52 24 62 15 74 18C86 21 91 34 86 46C82 54 71 57 64 53C58 49 56 42 56 35ZM55 31C46 31 41 25 43 19C45 14 53 15 57 22"
-      stroke="#23322E"
-      strokeWidth="1.8"
+      d="M52 60c-3 10 1 18 9 18s12-8 9-18"
+      stroke="#1D7A6E"
+      strokeWidth="2.2"
       strokeLinecap="round"
+    />
+    <circle cx="61" cy="78" r="3" fill="#1D7A6E" />
+    {/* Doctor kneeling legs */}
+    <path
+      d="M46 108h32c4 0 7 3 7 7s-3 6-7 6H48c-5 0-8-4-7-9l5-4z"
+      fill="#1D7A6E"
+      stroke="#1D2D2A"
+      strokeWidth="2.2"
       strokeLinejoin="round"
     />
+    {/* Doctor raised arm for high-five */}
     <path
-      d="M113 64C121 72 130 78 139 76C146 74 159 73 164 78C168 83 168 95 166 102L142 126C136 130 128 128 131 122L146 108L116 118C108 120 103 113 110 109L137 98"
-      stroke="#23322E"
-      strokeWidth="1.9"
+      d="M75 68c11-4 18-11 25-21"
+      stroke="#FFFFFF"
+      strokeWidth="9"
       strokeLinecap="round"
-      strokeLinejoin="round"
     />
     <path
-      d="M139 58C139 46 150 40 161 45C170 50 170 64 161 70C152 75 140 69 139 58ZM166 119H214"
-      stroke="#23322E"
-      strokeWidth="1.8"
+      d="M75 68c11-4 18-11 25-21"
+      stroke="#1D2D2A"
+      strokeWidth="2.2"
       strokeLinecap="round"
+    />
+    <circle cx="101" cy="46" r="4.5" fill="#FCE0CA" stroke="#1D2D2A" strokeWidth="2" />
+
+    {/* Happy Child (right, sitting on soft coral cushion) */}
+    <rect x="122" y="106" width="54" height="16" rx="8" fill="#F9C6B6" stroke="#1D2D2A" strokeWidth="2.1" />
+    {/* Child head & curls */}
+    <circle cx="147" cy="60" r="13.5" fill="#FCE0CA" stroke="#1D2D2A" strokeWidth="2.2" />
+    <path
+      d="M134 57c1-8 8-12 15-11 7 1 12 6 11 12-4-4-9-5-14-4-5 1-8 2-12 3z"
+      fill="#4A3528"
+    />
+    <circle cx="142.5" cy="60.5" r="1.5" fill="#1D2D2A" />
+    <circle cx="151.5" cy="60.5" r="1.5" fill="#1D2D2A" />
+    <path d="M143.5 66c2 2.2 5 2.2 7 0" stroke="#1D2D2A" strokeWidth="1.9" strokeLinecap="round" />
+    <circle cx="139" cy="64" r="2" fill="#F5A695" opacity="0.7" />
+    <circle cx="155" cy="64" r="2" fill="#F5A695" opacity="0.7" />
+
+    {/* Child sunny yellow top */}
+    <path
+      d="M133 76c0-4 6-6 14-6s14 2 14 6l3 30h-34l3-30z"
+      fill="#F4B942"
+      stroke="#1D2D2A"
+      strokeWidth="2.2"
       strokeLinejoin="round"
     />
-    {/* Tiny happy sparkle above high-five */}
-    <path d="M110 42V48M104 46L107 49M116 46L113 49" stroke="#E86F54" strokeWidth="1.8" strokeLinecap="round" />
+    {/* Child raised arm meeting high-five */}
+    <path
+      d="M134 78c-12-5-20-14-27-29"
+      stroke="#F4B942"
+      strokeWidth="8"
+      strokeLinecap="round"
+    />
+    <path
+      d="M134 78c-12-5-20-14-27-29"
+      stroke="#1D2D2A"
+      strokeWidth="2.2"
+      strokeLinecap="round"
+    />
+    <circle cx="107" cy="47" r="4.2" fill="#FCE0CA" stroke="#1D2D2A" strokeWidth="2" />
   </svg>
 );
 
-/* 8. Minimalist Pastel Vignette: Doctor & Child Playing on a Floor Mat */
+/* 8. Minimalist Storybook Cartoon SVG: Playful Floor Mat, Wooden Blocks & Child (Home Quick Help) */
 export const LineArtPlayMatGraphic: React.FC<{ className?: string }> = ({
   className = 'w-36 sm:w-44 h-auto shrink-0',
 }) => (
   <svg
-    viewBox="0 0 210 120"
+    viewBox="0 0 196 136"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    aria-label="Minimalist pastel illustration of a pediatric physiotherapist playing with blocks on a mat with a smiling child"
+    aria-label="Cartoon illustration of a child and doctor playing with wooden blocks and a therapy ball on a cozy mat"
     className={className}
   >
-    {/* Soft round mint floor mat */}
-    <ellipse cx="105" cy="96" rx="92" ry="18" fill="#CBEAE0" />
-    {/* Child sitting left */}
-    <circle cx="56" cy="52" r="13" fill="#F5C9A5" />
-    <path d="M43 49C45 38 58 35 66 43C69 46 69 51 67 54C61 48 51 47 43 49Z" fill="#C96A42" />
-    <circle cx="53" cy="53" r="1.4" fill="#23322E" />
-    <circle cx="61" cy="53" r="1.4" fill="#23322E" />
-    <path d="M55 58C56.5 60 59.5 60 61 58" stroke="#7A3E30" strokeWidth="1.5" strokeLinecap="round" />
-    <path d="M46 67C46 64 66 64 66 67L68 88H44L46 67Z" fill="#89BD8E" />
-    <path d="M46 87H67C71 87 74 91 72 95H46C42 95 42 87 46 87Z" fill="#5278A8" />
+    {/* Soft pastel play mat */}
+    <ellipse cx="98" cy="116" rx="84" ry="14" fill="#DFF2EB" stroke="#1D7A6E" strokeWidth="2" />
+    <ellipse cx="98" cy="116" rx="64" ry="8" fill="#FFFDF7" opacity="0.75" />
 
-    {/* Playful wooden blocks between them */}
-    <rect x="86" y="83" width="16" height="12" rx="3" fill="#F4B942" stroke="#23322E" strokeWidth="1.4" />
-    <rect x="104" y="83" width="16" height="12" rx="3" fill="#E86F54" stroke="#23322E" strokeWidth="1.4" />
-    <rect x="95" y="70" width="16" height="13" rx="3" fill="#FFFFFF" stroke="#23322E" strokeWidth="1.4" />
+    {/* Floating playful stars & rainbow arc */}
+    <path d="M24 44a22 22 0 0 1 40-12" stroke="#F6C8B8" strokeWidth="4.5" strokeLinecap="round" />
+    <path d="M30 45a16 16 0 0 1 28-8" stroke="#FDE18E" strokeWidth="4" strokeLinecap="round" />
+    <circle cx="164" cy="30" r="4" fill="#F4B942" />
+    <circle cx="176" cy="44" r="2.6" fill="#E86F54" />
 
-    {/* Friendly Doctor sitting right on the mat */}
-    <circle cx="148" cy="40" r="15" fill="#F3C39D" />
-    <path d="M133 38C134 22 152 18 162 28C167 34 167 45 162 51C156 44 146 37 133 38Z" fill="#5B4138" />
-    <circle cx="143" cy="41" r="1.5" fill="#23322E" />
-    <circle cx="151" cy="41" r="1.5" fill="#23322E" />
-    <path d="M144 46.5C146 48.5 149 48.5 151 46.5" stroke="#7A3E30" strokeWidth="1.5" strokeLinecap="round" />
-    {/* Soft white doctor coat + pastel sweater */}
-    <path d="M131 58C134 53 162 53 166 60L172 88H126L131 58Z" fill="#FFFFFF" stroke="#23322E" strokeWidth="1.6" />
-    <path d="M143 56H155L153 79H145L143 56Z" fill="#FDE18E" />
-    <path d="M124 86C124 81 174 81 174 89C174 96 124 97 124 86Z" fill="#7D6252" />
-    {/* Doctor reaching gently toward the blocks */}
-    <path d="M132 64L113 73" stroke="#23322E" strokeWidth="1.8" strokeLinecap="round" />
-    <circle cx="111" cy="74" r="3.5" fill="#F3C39D" stroke="#23322E" strokeWidth="1.2" />
-    {/* Soft floating heart */}
+    {/* Big cheerful therapy ball (right) */}
+    <circle cx="152" cy="86" r="24" fill="#FFE49E" stroke="#1D2D2A" strokeWidth="2.2" />
+    <path d="M131 76c12 5 28 5 42 0" stroke="#F4B942" strokeWidth="3" strokeLinecap="round" />
+    <path d="M130 92c13 5 30 5 44 0" stroke="#E86F54" strokeWidth="2.5" strokeLinecap="round" />
+
+    {/* Happy seated toddler playing with blocks */}
+    <circle cx="66" cy="54" r="14" fill="#FCE0CA" stroke="#1D2D2A" strokeWidth="2.2" />
+    {/* Cute hair tuft */}
     <path
-      d="M99 47C99 44 103 42.5 105 45C107 42.5 111 44 111 47C111 51 105 54.5 105 54.5C105 54.5 99 51 99 47Z"
-      fill="#E86F54"
-      fillOpacity="0.8"
+      d="M54 50c1-8 8-13 16-11 6 1 10 6 10 11-4-3-9-4-14-3-4 1-8 2-12 3z"
+      fill="#3B2E28"
     />
+    <path d="M66 39c1-4 5-6 8-4" stroke="#3B2E28" strokeWidth="2.2" strokeLinecap="round" />
+    {/* Toddler smiling face */}
+    <circle cx="62" cy="55" r="1.5" fill="#1D2D2A" />
+    <circle cx="71" cy="55" r="1.5" fill="#1D2D2A" />
+    <path d="M63 61c2 2.2 5 2.2 7 0" stroke="#1D2D2A" strokeWidth="1.9" strokeLinecap="round" />
+    <circle cx="58.5" cy="58.5" r="2" fill="#F5A695" opacity="0.7" />
+    <circle cx="74.5" cy="58.5" r="2" fill="#F5A695" opacity="0.7" />
+
+    {/* Toddler coral dungaree / shirt */}
+    <path
+      d="M50 74c0-5 7-8 16-8s16 3 16 8l4 31H46l4-31z"
+      fill="#E86F54"
+      stroke="#1D2D2A"
+      strokeWidth="2.2"
+      strokeLinejoin="round"
+    />
+    <rect x="56" y="76" width="20" height="20" rx="4" fill="#1D7A6E" stroke="#1D2D2A" strokeWidth="2" />
+    {/* Toddler outstretched reaching arm */}
+    <path d="M80 79l16 7" stroke="#FCE0CA" strokeWidth="7" strokeLinecap="round" />
+    <path d="M80 79l16 7" stroke="#1D2D2A" strokeWidth="2.1" strokeLinecap="round" />
+
+    {/* Colorful stacked wooden blocks in the center */}
+    <rect x="94" y="96" width="18" height="18" rx="4" fill="#F4B942" stroke="#1D2D2A" strokeWidth="2" />
+    <rect x="114" y="96" width="18" height="18" rx="4" fill="#E86F54" stroke="#1D2D2A" strokeWidth="2" />
+    <rect x="103" y="77" width="18" height="18" rx="4" fill="#1D7A6E" stroke="#1D2D2A" strokeWidth="2" />
+    {/* Tiny star on top block */}
+    <circle cx="112" cy="86" r="2.6" fill="#FFF5D6" />
   </svg>
 );
 
-/* 9. Minimalist Pastel Vignette: Physiotherapist Chatting Warmly With a Parent / Adult */
+/* 9. Minimalist Storybook Cartoon SVG: Caring Physiotherapist Chatting with Family / All Ages */
 export const LineArtParentChatGraphic: React.FC<{ className?: string }> = ({
   className = 'w-36 sm:w-44 h-auto shrink-0',
 }) => (
   <svg
-    viewBox="0 0 210 120"
+    viewBox="0 0 198 136"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    aria-label="Minimalist pastel illustration of a smiling physiotherapist listening warmly to a parent"
+    aria-label="Cartoon illustration of a friendly physiotherapist sharing a recovery plan with a smiling adult"
     className={className}
   >
-    <ellipse cx="105" cy="105" rx="88" ry="11" fill="#ECE6F9" />
-    {/* Warm smiling physiotherapist (left) */}
-    <circle cx="62" cy="34" r="14" fill="#F5C9A5" />
-    <path d="M48 31C48 19 64 15 73 23C76 26 76 31 74 34C66 28 56 28 48 31Z" fill="#6D4E42" />
-    <path d="M42 29C38 22 44 16 50 21" stroke="#6D4E42" strokeWidth="4" strokeLinecap="round" />
-    <circle cx="64" cy="34" r="1.4" fill="#23322E" />
-    <circle cx="70" cy="33.5" r="1.4" fill="#23322E" />
-    <path d="M64 39.5C66 41.5 69.5 41.5 71 39" stroke="#7A3E30" strokeWidth="1.5" strokeLinecap="round" />
-    {/* Mint clinical scrubs + clipboard */}
-    <path d="M48 52C52 48 70 48 74 54L77 78H45L48 52Z" fill="#9ED3C5" stroke="#23322E" strokeWidth="1.5" />
-    <path d="M48 78H78C83 78 86 84 86 101H78V86H48V78Z" fill="#7DBBA9" stroke="#23322E" strokeWidth="1.5" />
-    <rect x="75" y="55" width="14" height="17" rx="2.5" transform="rotate(14 75 55)" fill="#FFF5D6" stroke="#23322E" strokeWidth="1.4" />
-    {/* Stool */}
-    <path d="M43 87H72M49 87L46 104M66 87L69 104" stroke="#6E5A4F" strokeWidth="2.2" strokeLinecap="round" />
+    {/* Soft pastel backdrop */}
+    <ellipse cx="99" cy="122" rx="82" ry="9" fill="#EAE2F8" />
+    <circle cx="64" cy="70" r="38" fill="#E6F5F0" />
+    <circle cx="138" cy="74" r="34" fill="#F5EEFC" />
 
-    {/* Cozy pastel chair + smiling parent/adult (right) */}
-    <path d="M132 60H174C178 60 181 64 181 69V92H128V65C128 62 130 60 132 60Z" fill="#F5CED0" stroke="#23322E" strokeWidth="1.4" />
-    <path d="M136 92L133 104M173 92L176 104" stroke="#8C6D6B" strokeWidth="2.2" strokeLinecap="round" />
-    <circle cx="145" cy="39" r="13.5" fill="#F7D0B0" />
-    <path d="M135 32C140 23 158 24 160 39C160 45 157 48 152 48C152 41 146 34 135 32Z" fill="#4D3A33" />
-    <circle cx="140" cy="39" r="1.4" fill="#23322E" />
-    <path d="M137 44C139 46 142 46 144 44" stroke="#7A3E30" strokeWidth="1.5" strokeLinecap="round" />
-    {/* Warm mustard cardigan */}
-    <path d="M134 55C138 51 154 52 158 59L160 80H131L134 55Z" fill="#F4B942" stroke="#23322E" strokeWidth="1.5" />
-    <path d="M131 80H154V87H124V101H116V84C116 81 122 80 131 80Z" fill="#B5D8D0" stroke="#23322E" strokeWidth="1.5" />
-    {/* Friendly conversation dots between them */}
-    <circle cx="99" cy="34" r="2.2" fill="#1D7A6E" />
-    <circle cx="107" cy="31" r="2.6" fill="#E86F54" />
-    <circle cx="115" cy="34" r="2.2" fill="#F4B942" />
+    {/* Warm speech bubble with heart between them */}
+    <rect x="84" y="14" width="38" height="26" rx="13" fill="#FFFFFF" stroke="#664CB0" strokeWidth="2" />
+    <path d="M98 40l-4 7 9-6" fill="#FFFFFF" stroke="#664CB0" strokeWidth="2" strokeLinejoin="round" />
+    <path
+      d="M103 32s-6-3.5-6-7.6a3.4 3.4 0 0 1 6-2.1 3.4 3.4 0 0 1 6 2.1c0 4.1-6 7.6-6 7.6z"
+      fill="#E86F54"
+    />
+
+    {/* Friendly Physiotherapist (left) */}
+    <circle cx="49" cy="40" r="7.5" fill="#2A3B38" />
+    <circle cx="62" cy="50" r="14" fill="#FCE0CA" stroke="#1D2D2A" strokeWidth="2.2" />
+    <path
+      d="M49 48c2-9 9-14 18-12 5 1 9 5 9 10-4-3-10-4-15-3-4 1-8 3-12 5z"
+      fill="#2A3B38"
+    />
+    <circle cx="58" cy="51" r="1.5" fill="#1D2D2A" />
+    <circle cx="66.5" cy="51" r="1.5" fill="#1D2D2A" />
+    <path d="M59 56.5c2 2.1 5 2.1 7 0" stroke="#1D2D2A" strokeWidth="1.9" strokeLinecap="round" />
+
+    {/* Doctor coat */}
+    <path
+      d="M44 70c0-5 7-8 18-8s18 3 18 8l4 46H40l4-46z"
+      fill="#FFFFFF"
+      stroke="#1D2D2A"
+      strokeWidth="2.2"
+      strokeLinejoin="round"
+    />
+    <path d="M56 63l6 14 6-14" fill="#DFF5EE" stroke="#1D7A6E" strokeWidth="2" strokeLinejoin="round" />
+    {/* Clipboard exercise plan */}
+    <rect x="74" y="76" width="22" height="28" rx="4" fill="#FFF5D6" stroke="#1D2D2A" strokeWidth="2" />
+    <rect x="81" y="73" width="8" height="5" rx="2" fill="#1D7A6E" />
+    <path d="M79 86h12M79 92h9M79 98h11" stroke="#1D7A6E" strokeWidth="2" strokeLinecap="round" />
+
+    {/* Smiling Adult / Family Member (right) */}
+    <circle cx="140" cy="52" r="14" fill="#F8D4BA" stroke="#1D2D2A" strokeWidth="2.2" />
+    <path
+      d="M126 51c1-9 8-14 16-13 8 1 13 6 12 14-4-4-9-6-15-5-5 1-9 2-13 4z"
+      fill="#3A2D28"
+    />
+    <circle cx="135.5" cy="53" r="1.5" fill="#1D2D2A" />
+    <circle cx="144.5" cy="53" r="1.5" fill="#1D2D2A" />
+    <path d="M136.5 58.5c2 2.1 5 2.1 7 0" stroke="#1D2D2A" strokeWidth="1.9" strokeLinecap="round" />
+    <circle cx="132" cy="56.5" r="2" fill="#F5A695" opacity="0.65" />
+    <circle cx="148" cy="56.5" r="2" fill="#F5A695" opacity="0.65" />
+
+    {/* Cozy lavender sweater */}
+    <path
+      d="M122 72c0-5 7-8 18-8s18 3 18 8l4 44h-44l4-44z"
+      fill="#8A6FD1"
+      stroke="#1D2D2A"
+      strokeWidth="2.2"
+      strokeLinejoin="round"
+    />
+    {/* Friendly waving / gesturing hand */}
+    <path d="M123 82l-13 6" stroke="#8A6FD1" strokeWidth="7" strokeLinecap="round" />
+    <path d="M123 82l-13 6" stroke="#1D2D2A" strokeWidth="2.1" strokeLinecap="round" />
+    <circle cx="109" cy="88" r="3.8" fill="#F8D4BA" stroke="#1D2D2A" strokeWidth="1.9" />
   </svg>
 );
+
 

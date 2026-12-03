@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, Mail, Phone, Printer } from 'lucide-react';
+import { ArrowLeft, Mail, MapPin, Phone, Printer } from 'lucide-react';
 import { DOCTOR_CONTACT, TranslationContent } from '../data/translations';
 
 interface ResumeViewProps {
@@ -71,21 +71,64 @@ export const ResumeView: React.FC<ResumeViewProps> = ({ t, onBack }) => {
             02. Work Experience
           </h2>
           <ul className="space-y-3 text-sm text-[#2C3E3A]">
-            <li>
-              <strong className="text-[#1D2D2A]">Full-Time Job · Pediatric Physiotherapist (Current)</strong> — Helping
-              Hands Child Development &amp; Education Center
+            <li className="rounded-2xl border border-[#EDE7DC] bg-[#FCFBF8] px-4 py-3 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+              <div className="space-y-0.5">
+                <p className="font-bold text-[#1D2D2A]">
+                  Full-Time Job · Pediatric Physiotherapist (Current)
+                </p>
+                <p className="text-xs sm:text-sm text-[#455652]">
+                  Helping Hands Child Development &amp; Education Center
+                </p>
+              </div>
+              <span className="inline-flex items-center gap-1 self-start rounded-lg border border-[#CBE6DC] bg-[#E8F6F1] px-2.5 py-1 text-xs font-semibold text-[#1D7A6E] shrink-0">
+                <MapPin className="h-3.5 w-3.5 shrink-0" />
+                <span>Anand, Gujarat</span>
+              </span>
             </li>
-            <li>
-              <strong className="text-[#1D2D2A]">Personal Home Visits (Ongoing)</strong> — Individual
-              home-based pediatric physiotherapy sessions (work-based charges)
+
+            <li className="rounded-2xl border border-[#EDE7DC] bg-[#FCFBF8] px-4 py-3 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+              <div className="space-y-0.5">
+                <p className="font-bold text-[#1D2D2A]">
+                  Personal Home Visits (Ongoing)
+                </p>
+                <p className="text-xs sm:text-sm text-[#455652]">
+                  Individual home-based physiotherapy sessions (work-based charges)
+                </p>
+              </div>
+              <span className="inline-flex items-center gap-1 self-start rounded-lg border border-[#F3DC96] bg-[#FFF8DF] px-2.5 py-1 text-xs font-semibold text-[#8A6114] shrink-0">
+                <MapPin className="h-3.5 w-3.5 shrink-0" />
+                <span>Home-Based Visits</span>
+              </span>
             </li>
-            <li>
-              <strong className="text-[#1D2D2A]">On-Call Hospital Care &amp; NGO Seva (Ongoing)</strong> — Shaishav
-              Hospital, Sadguru Children Hospital, and Saksham Divyang Center (NGO)
+
+            <li className="rounded-2xl border border-[#EDE7DC] bg-[#FCFBF8] px-4 py-3 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+              <div className="space-y-0.5">
+                <p className="font-bold text-[#1D2D2A]">
+                  On-Call Hospital Care &amp; NGO Seva (Ongoing)
+                </p>
+                <p className="text-xs sm:text-sm text-[#455652]">
+                  Shaishav Hospital, Sadguru Children Hospital, and Saksham Divyang Center (NGO)
+                </p>
+              </div>
+              <span className="inline-flex items-center gap-1 self-start rounded-lg border border-[#E6DFD3] bg-white px-2.5 py-1 text-xs font-semibold text-[#52635F] shrink-0">
+                <MapPin className="h-3.5 w-3.5 shrink-0" />
+                <span>Hospitals &amp; NGO</span>
+              </span>
             </li>
-            <li>
-              <strong className="text-[#1D2D2A]">Previous Job · Pediatric Clinical Therapist</strong> — Relife
-              Developmental Center for Children &amp; Adults (RDCC)
+
+            <li className="rounded-2xl border border-[#EDE7DC] bg-[#FCFBF8] px-4 py-3 flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+              <div className="space-y-0.5">
+                <p className="font-bold text-[#1D2D2A]">
+                  Previous Job · Pediatric Clinical Therapist
+                </p>
+                <p className="text-xs sm:text-sm text-[#455652]">
+                  Relife Developmental Center for Children &amp; Adults (RDCC)
+                </p>
+              </div>
+              <span className="inline-flex items-center gap-1 self-start rounded-lg border border-[#F4C8B9] bg-[#FEF0EB] px-2.5 py-1 text-xs font-semibold text-[#B94A32] shrink-0">
+                <MapPin className="h-3.5 w-3.5 shrink-0" />
+                <span>Vadodara, Gujarat</span>
+              </span>
             </li>
           </ul>
         </section>
